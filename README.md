@@ -2,7 +2,7 @@
 
 Frosted glass for Discord's dark theme. Translucent blurred panels over your own background, rounded surfaces and soft glass shadows.
 
-![Preview](https://github.com/kr1zk/Blurcord/blob/main/.assets/preview.png?raw=true)
+![Preview](https://github.com/kr1zk/Blurcord/blob/main/.assets/preview1.png?raw=true)
 
 > [!IMPORTANT]
 > - Switch Discord to the dark theme in `Settings > Appearance`. The light theme isn't styled.
